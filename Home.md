@@ -7,5 +7,5 @@ The primary goal for this space is to develop-in-the-open.
 
 As it currently stands the best way to share modeling, using open source methods is via the Archi modeling tool and its collaboration plugin 
 
-You can find instructions  here on how to setup Archi 
+You can find instructions  here on how to setup [[Archi]]
 
