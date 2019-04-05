@@ -1,4 +1,3 @@
-[[_TOC_]]
 # Intro 
 Archi is an opensource Enterprise Architecture modeling tool. Archi supports the Archimate modeling standard developed by the Open Group... Creators of TOGAF.
 
@@ -9,7 +8,10 @@ Archi is an opensource Enterprise Architecture modeling tool. Archi supports the
 - Install-able  
 - Portable
 
-For those who don't have access to install application I would recommend the [64bit Portable version](https://www.archimatetool.com/downloads/root43/Archi-Win64-4.3.zip).
+For those who don't have access to install application I would recommend the 64bit Portable version.
+
+[**Windows 64-bit Portable Zip**](https://www.archimatetool.com/download/)
+
 
 # Setup
 - Download the Archi zip file and extract its contents to your desktop or the root of C:\Archi ... *where ever you have write access.*
