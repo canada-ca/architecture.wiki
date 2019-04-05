@@ -28,30 +28,30 @@ For those who don't have access to install application I would recommend the 64b
 
 # Collaboration Plugin Setup
 
-- Download the latest version of the Archi collaboration plugin. It can be found [here](https://www.archimatetool.com/downloads/plugins/org.archicontribs.modelrepository_0.3.6.201809112225.zip) or [here](https://www.archimatetool.com/plugins/#) .
+- Download the latest version of the Archi collaboration plugin. It can be found [here](https://www.archimatetool.com/plugins/#) .
 - Launch Archi
 - From Archi, Click the Help Menu and then Click "Install Archi Plugin"
 
-    ![archiplugin](/uploads/c6a712bea074284d6d8c92c4716ba56a/archiplugin.jpg)
+![](https://user-images.githubusercontent.com/367922/55601681-0d052b00-5730-11e9-9ced-05c6a5c5dfb3.png)
 
 - Select the Zip file you just downloaded and Press OK
 
-![plugin_install](/uploads/bef6c22cfa42a7c99888c17b308a5639/plugin_install.JPG)
+![](https://user-images.githubusercontent.com/367922/55601684-11c9df00-5730-11e9-90c8-9560603433e0.png)
 
 - Click Yes to restart Archi
 
-    ![archi_restart](/uploads/e6dbd4bb0815f80ecb88d9e4ddaae5f6/archi_restart.JPG)
+![](https://user-images.githubusercontent.com/367922/55601690-155d6600-5730-11e9-9a28-9c82e64a97f8.png)
 
 - You should now see the collaboration Menu in Archi ... You finished the plugin install :) 
 
-    ![archi_plugin_success](/uploads/23e8e66adafff72f20eeaa691872acaf/archi_plugin_success.jpg)
+![](https://user-images.githubusercontent.com/367922/55601695-18585680-5730-11e9-9629-addd60fa3bb9.png)
 
 # Configure Archi for a Github or GCCode repo
 This will link Archi to our Git repository
 
 - From inside Archi, under the Collaboration Menu, Select **Import Remote Model to Workspace**
 
-    ![archi_collab_blank](/uploads/f80f185332ca6d423da17e07fd2c9587/archi_collab_blank.JPG)
+![](https://user-images.githubusercontent.com/367922/55601701-1e4e3780-5730-11e9-92c0-b0814aa0dae2.png)
 
 - Enter in your GCCode login information and git URL
  - Our git url https://gccode
