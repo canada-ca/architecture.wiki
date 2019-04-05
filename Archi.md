@@ -2,7 +2,7 @@
 Archi is an opensource Enterprise Architecture modeling tool. Archi supports the Archimate modeling standard developed by the Open Group... Creators of TOGAF.
 
 # Download
-[Archi comes in 4 flavors of Windows executable. ](https://www.archimatetool.com/download/)
+[Archi comes in 4 flavors of Windows package. ](https://www.archimatetool.com/download/)
 - 32 Bit 
 - 64 bit
 - Install-able  
