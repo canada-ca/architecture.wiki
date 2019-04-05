@@ -16,15 +16,15 @@ For those who don't have access to install application I would recommend the 64b
 # Setup
 - Download the Archi zip file and extract its contents to your desktop or the root of C:\Archi ... *where ever you have write access.*
 
-    ![extracted](/uploads/1f068cac0c8596ec81c3cad651cf8791/extracted.JPG)
+![](https://user-images.githubusercontent.com/367922/55601664-ffe83c00-572f-11e9-8d73-d9bdfce7889c.png)
 
 - From inside the Archi folder launch **Archi.exe**
 
-    ![launch](/uploads/039e08828262f2200a288e12adfe526c/launch.JPG)
+![](https://user-images.githubusercontent.com/367922/55601669-05458680-5730-11e9-9cab-b14bba58995e.png)
 
 - Archi will load and start with a blank Model ... Time to learn how to use Archi :) 
 
-    ![archi_launched](/uploads/2dc4acd3c3bb5e3be3259bfd7d115554/archi_launched.JPG)
+![](https://user-images.githubusercontent.com/367922/55601675-0a0a3a80-5730-11e9-9d0d-f9a684c9801f.png)
 
 # Collaboration Plugin Setup
 
