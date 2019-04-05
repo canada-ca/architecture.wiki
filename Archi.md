@@ -56,5 +56,5 @@ This will link Archi to our Git repository
 - Enter in your GCCode login information and git URL
  - Our git url https://gccode
 
-    ![archi_collab_fill](/uploads/a6c3f410d619040c5a05534da55ccfe8/archi_collab_fill.JPG) 
+![](https://user-images.githubusercontent.com/367922/55601986-79345e80-5731-11e9-9376-29258620b9ff.png)
 
