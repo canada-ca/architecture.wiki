@@ -53,8 +53,8 @@ This will link Archi to our Git repository
 
 ![](https://user-images.githubusercontent.com/367922/55601701-1e4e3780-5730-11e9-92c0-b0814aa0dae2.png)
 
-- Enter in your GCCode login information and git URL
- - Our git url https://gccode
+- Enter in your github login information and github repository URL
+ - https://...
 
 ![](https://user-images.githubusercontent.com/367922/55601986-79345e80-5731-11e9-9376-29258620b9ff.png)
 
